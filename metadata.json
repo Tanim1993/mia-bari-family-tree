@@ -1,0 +1,6 @@
+{
+  "name": "Family Tree Management",
+  "description": "A modern, warm, and personal Family Tree Management application for managing family lineage, relationships, photo galleries, ancestral properties, and member profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

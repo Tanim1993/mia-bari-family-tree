@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #FDFBF7;
+    color: #1E1D1B;
+  }
+
+  h1, h2, h3, .font-serif-bold {
+    font-family: 'Playfair Display', Georgia, Cambria, "Times New Roman", Times, serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Bold Typography Custom Enhancements */
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-sans-bold {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+}
+
+.card-bold {
+  background-color: #FFFFFF;
+  border: 1px solid #E6DFD3;
+  box-shadow: 0 4px 20px -2px rgba(40, 54, 24, 0.05);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-bold:hover {
+  border-color: #D4C9B8;
+  box-shadow: 0 8px 30px -4px rgba(40, 54, 24, 0.08);
+}
+
+.badge-bold-green {
+  background-color: #283618;
+  color: #FDFBF7;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.badge-bold-clay {
+  background-color: #BC6C25;
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+/* Custom Scrollbar for Tree Canvas */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8F5EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8CEBD;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BC6C25;
+}
